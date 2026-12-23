@@ -24,7 +24,7 @@ The project uses SQL for data cleaning, data consolidation, and business analysi
 - Power BI / Dashboard Visualization
 - Data Analysis
 - Data Visualization
-
+https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20215750.png?raw=true
 ## 📊 Dashboard Highlights
 
 The dashboard includes:
