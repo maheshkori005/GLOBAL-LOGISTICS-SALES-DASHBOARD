@@ -55,11 +55,19 @@ Key SQL analyses:
 - Total Revenue, Total Cost, and Total Profit
 - Profit Margin Percentage
 
-
+**1. Sales Revenue & Profit by Country**
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221619.png?raw=true)
+
+**2. Top 5 Best-Selling Products**
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221642.png?raw=true)
+
+**3. Best Sales Representatives**
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221703.png?raw=true)
+
+**4. Which store locations generated the highest sales ?**
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221727.png?raw=true)
+
+**5. What are the key sales and profit insights for the selected**
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221931.png?raw=true)
 
 ## 📈 Key Business Insights
