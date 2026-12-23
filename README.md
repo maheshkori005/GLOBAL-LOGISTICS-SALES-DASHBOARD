@@ -54,6 +54,8 @@ Key SQL analyses:
 - Total Transactions and Quantity Sold
 - Total Revenue, Total Cost, and Total Profit
 - Profit Margin Percentage
+
+
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221619.png?raw=true)
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221642.png?raw=true)
   ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221703.png?raw=true)
