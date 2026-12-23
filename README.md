@@ -57,22 +57,19 @@ Key SQL analyses:
   
 
 **1. Sales Revenue & Profit by Country**
-  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221619.png?raw=true)
+  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20230504.png?raw=true)
   
-
 **2. Top 5 Best-Selling Products**
-  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221642.png?raw=true)
+  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20230416.png?raw=true)
   
-
 **3. Best Sales Representatives**
-  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221703.png?raw=true)
+  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20230309.png?raw=true)
   
-
 **4. Which store locations generated the highest sales ?**
-  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221727.png?raw=true)
+  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20230206.png?raw=true)
 
 **5. What are the key sales and profit insights for the selected**
-  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20221931.png?raw=true)
+  ![image alt](https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202026-12-23%20230106.png?raw=true)
 
 ## 📈 Key Business Insights
 
