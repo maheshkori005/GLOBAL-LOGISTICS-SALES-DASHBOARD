@@ -1,5 +1,6 @@
 # GLOBAL-LOGISTICS-SALES-DASHBOARD
 # 🌍 Global Logistics Sales Analysis Dashboard
+<img width="1243" height="698" alt="image" src="https://github.com/maheshkori005/GLOBAL-LOGISTICS-SALES-DASHBOARD/blob/main/Screenshot%202024-06-15%20174733.png" />
 
 ## 📌 Project Overview
 
